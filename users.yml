@@ -1,0 +1,22 @@
+user:
+  isAdmin: true
+  name: Artem
+  age: 36
+  position: DevOps
+  skills:
+    - name: docker
+      level: 5
+      desctiption: |
+        Qui ratione aliquam et itaque officiis aliquam.
+        In voluptas officia quidem ad.
+        Alias natus corporis reprehenderit quia est accusamus corporis.
+  place:
+    country: Russia
+    city: Moscow
+    street: Lenina
+    house: 43
+    apt: 7
+  pets:
+    - name: Vasya
+      breed: mixed
+      canMeow: true
